@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title> Ecosistemas Lab 2 - posts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Vlogcito</h1>
+  <button id="toggle-create">Crear Post</button>
+  <div id="message"></div>
+
+  <div id="create-form" style="display:none;">
+    <form id="form-post">
+      <input name="imageUrl" placeholder="Image URL" required />
+      <input name="title" placeholder="Title" required />
+      <textarea name="description" placeholder="Description" required></textarea>
+      <button type="submit">Postear</button>
+    </form>
+  </div>
+
+  <div id="posts"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
